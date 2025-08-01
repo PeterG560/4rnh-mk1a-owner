@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>4RnH Mk.1 Owner</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      background: #fff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.5fr 0.5fr repeat(15, 1fr);
+      grid-template-rows: repeat(13, 40px);
+      border: 1px solid #000;
+    }
+    .cell {
+      border: 1px solid black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .today {
+      background: #F5DEB3;
+    }
+    .footer {
+      grid-column: 1 / span 18;
+      background: #eee;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 10px 0;
+    }
+    .footer button {
+      padding: 8px 16px;
+    }
+    .side-image {
+      grid-row: 1 / 13;
+      grid-column: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .side-image img {
+      height: 90%;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid">
+    <!-- Rotated label as image -->
+    <div class="side-image">
+      <img src="4rnh_net_Owner_Vertical_Label.png" alt="4rnh.net Owner label">
+    </div>
+
+    <!-- Today row (DD/MM/YY) -->
+    <div class="cell today" style="grid-row: 5; grid-column: 3;">01</div>
+    <div class="cell today" style="grid-row: 5; grid-column: 4;">08</div>
+    <div class="cell today" style="grid-row: 5; grid-column: 5;">25</div>
+
+    <!-- Booking Form overlay -->
+    <div class="cell" style="grid-row: 8 / 13; grid-column: 2 / 18; background: rgba(255,255,255,0.9); z-index:1;">
+      Booking Form Pop-Up
+    </div>
+
+    <!-- Bottom row: G icon and menu -->
+    <div class="cell" style="grid-row: 13; grid-column: 1 / 3;">
+      <img src="g-icon.png" alt="G" style="height: 30px;">
+    </div>
+    <div class="cell" style="grid-row: 13; grid-column: 3 / 7;">Booking</div>
+    <div class="cell" style="grid-row: 13; grid-column: 7 / 11;">Set-up</div>
+    <div class="cell" style="grid-row: 13; grid-column: 11 / 15;">Log Out</div>
+  </div>
+</body>
+</html>
